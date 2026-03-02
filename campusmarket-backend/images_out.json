@@ -1,0 +1,27 @@
+[
+  {
+    "ID_Producto": 5,
+    "Nombre": "perfume",
+    "Imagen_URL": "https://imjfuwimelxzyeaotmkj.supabase.co/storage/v1/object/public/campusmarket-images/product-1772378644354-179967570.jpg"
+  },
+  {
+    "ID_Producto": 4,
+    "Nombre": "bolsa",
+    "Imagen_URL": "https://imjfuwimelxzyeaotmkj.supabase.co/storage/v1/object/public/campusmarket-images/product-1772378388101-831301636.jpg"
+  },
+  {
+    "ID_Producto": 3,
+    "Nombre": "Brownie Triple Chocolate",
+    "Imagen_URL": "https://imjfuwimelxzyeaotmkj.supabase.co/storage/v1/object/public/images/product-1772353004362-671010333.jpg"
+  },
+  {
+    "ID_Producto": 2,
+    "Nombre": "Coca Cola 600ml",
+    "Imagen_URL": "no-image.jpg"
+  },
+  {
+    "ID_Producto": 1,
+    "Nombre": "Tacos de Pastor",
+    "Imagen_URL": "no-image.jpg"
+  }
+]

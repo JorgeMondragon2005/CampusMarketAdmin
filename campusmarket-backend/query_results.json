@@ -1,0 +1,24 @@
+﻿[dotenv@17.2.3] injecting env (5) from .env -- tip: ΓÜÖ∩╕Å  override existing env vars with { override: true }
+[
+  {
+    "ID_Producto": 3,
+    "Nombre": "Brownie Triple Chocolate",
+    "Activo": true,
+    "ID_Vendedor": 1,
+    "Imagen_URL": "no-image.jpg"
+  },
+  {
+    "ID_Producto": 2,
+    "Nombre": "Coca Cola 600ml",
+    "Activo": true,
+    "ID_Vendedor": 1,
+    "Imagen_URL": "no-image.jpg"
+  },
+  {
+    "ID_Producto": 1,
+    "Nombre": "Tacos de Pastor",
+    "Activo": true,
+    "ID_Vendedor": 1,
+    "Imagen_URL": "no-image.jpg"
+  }
+]

@@ -1,0 +1,4 @@
+Jorge | jorge@gmail.com | Comprador
+Daniela | daniela@gmail.com | Administrador
+Elena | elena@gmail.com | Vendedor
+Will | marcomanuelbacablopez@gmail.com | Comprador

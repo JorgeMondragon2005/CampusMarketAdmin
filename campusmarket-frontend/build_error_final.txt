@@ -1,0 +1,241 @@
+﻿node.exe : [1m[33m[b
+aseline-browser-mappin
+g] The data in this 
+module is over two 
+months old.  To 
+ensure accurate 
+Baseline data, please 
+update: `npm i baselin
+e-browser-mapping@late
+st -D`[39m[22m
+En C:\Users\jorge\AppD
+ata\Roaming\npm\ng.ps1
+: 24 Carácter: 5
++     & "node$exe"  "$
+basedir/node_modules/@
+angular/cli/bin/ng.js"
+ $arg ...
++     ~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([1m[33m[   
+ basel...t -D`[39    
+m[22m:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+Application bundle generation failed. [4.031 seconds] - 2026-03-01T01:47:05.064Z
+
+[1m[31m[31mX [41;3
+1m[[41;97mERROR[41;3
+1m][0m [1mTS2307: 
+Cannot find module '..
+/../shared/confirmatio
+n-modal/confirmation-m
+odal.component' or 
+its corresponding 
+type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/admin/repo
+rts/reports.component.
+ts:5:43:
+[37m      5 Γöé 
+...ent } from [32m'..
+/../shared/confirmatio
+n-modal/confirmation-m
+odal.c[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/admin/repo
+rts/reports.component.
+ts:10:44:
+[37m      10 Γöé 
+...rts: 
+[CommonModule, 
+HttpClientModule, [32
+mConfirmationModalComp
+onent[37m],
+         Γò╡          
+                      
+          [32m~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0
+m
+
+  Unknown reference.
+
+    src/app/admin/repo
+rts/reports.component.
+ts:10:44:
+[37m      10 Γöé 
+...rts: 
+[CommonModule, 
+HttpClientModule, [32
+mConfirmationModalComp
+onent[37m],
+         Γò╡          
+                      
+          [32m~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0
+m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2307: Cannot 
+find module '../../sha
+red/confirmation-modal
+/confirmation-modal.co
+mponent' or its 
+corresponding type 
+declarations.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/admin/user
+-profile/user-profile.
+component.ts:6:43:
+[37m      6 Γöé 
+...ent } from [32m'..
+/../shared/confirmatio
+n-modal/confirmation-m
+odal.c[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mNG1010: 'imports' 
+must be an array of 
+components, 
+directives, pipes, or 
+NgModules.
+  Value could not be 
+determined 
+statically.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/admin/user
+-profile/user-profile.
+component.ts:11:58:
+[37m      11 Γöé 
+...dule, 
+RouterModule, 
+HttpClientModule, [32
+mConfirmationModalComp
+onent[37m],
+         Γò╡          
+                      
+          [32m~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0
+m
+
+  Unknown reference.
+
+    src/app/admin/user
+-profile/user-profile.
+component.ts:11:58:
+[37m      11 Γöé 
+...dule, 
+RouterModule, 
+HttpClientModule, [32
+mConfirmationModalComp
+onent[37m],
+         Γò╡          
+                      
+          [32m~~~~~~~
+~~~~~~~~~~~~~~~~~~~[0
+m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mTS2339: Property 
+'isAdmin' does not 
+exist on type 
+'AuthService'.[0m 
+[1m[35m[plugin 
+angular-compiler][0m
+
+    src/app/guards/adm
+in.guard.ts:9:48:
+[37m      9 Γöé     
+if (authService.isLogg
+edIn() && authService.
+[32misAdmin[37m()) {
+        Γò╡           
+                      
+                
+[32m~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mCould not resolve 
+"../../shared/confirma
+tion-modal/confirmatio
+n-modal.component"[0m
+
+    src/app/admin/repo
+rts/reports.component.
+ts:5:43:
+[37m      5 Γöé 
+...ent } from [32m'..
+/../shared/confirmatio
+n-modal/confirmation-m
+odal.c[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;9
+7mERROR[41;31m][0m 
+[1mCould not resolve 
+"../../shared/confirma
+tion-modal/confirmatio
+n-modal.component"[0m
+
+    src/app/admin/user
+-profile/user-profile.
+component.ts:6:43:
+[37m      6 Γöé 
+...ent } from [32m'..
+/../shared/confirmatio
+n-modal/confirmation-m
+odal.c[37m...
+        Γò╡           
+    [32m~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
